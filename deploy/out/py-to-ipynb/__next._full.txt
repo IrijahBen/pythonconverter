@@ -1,0 +1,312 @@
+1:"$Sreact.fragment"
+a:I[68027,["/_next/static/chunks/2qyfmejdkko0b.js"],"default",1]
+:HL["/_next/static/chunks/0xms5w3cqs6oy.css","style"]
+:HL["/_next/static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:T11a8,
+/* ---- rendered notebook document ---- */
+
+.nb-doc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.nb-cell + .nb-cell {
+  margin-top: 1.25rem;
+}
+
+.nb-prompt {
+  font-family: var(--font-mono-code), ui-monospace, monospace;
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.nb-md h1,
+.nb-md h2,
+.nb-md h3,
+.nb-md h4 {
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 1.25em 0 0.5em;
+  break-after: avoid;
+  scroll-margin-top: 80px;
+}
+
+.nb-md h1 {
+  font-size: 1.75em;
+}
+.nb-md h2 {
+  font-size: 1.4em;
+}
+.nb-md h3 {
+  font-size: 1.15em;
+}
+.nb-md h4 {
+  font-size: 1em;
+}
+.nb-md > *:first-child {
+  margin-top: 0;
+}
+
+.nb-md p {
+  margin: 0.75em 0;
+}
+
+.nb-md ul,
+.nb-md ol {
+  margin: 0.75em 0;
+  padding-left: 1.5em;
+}
+
+.nb-md ul {
+  list-style: disc;
+}
+.nb-md ol {
+  list-style: decimal;
+}
+
+.nb-md blockquote {
+  border-left: 3px solid var(--line);
+  padding-left: 0.9em;
+  color: var(--muted);
+  margin: 0.75em 0;
+}
+
+.nb-md a {
+  color: var(--brand-dark);
+  text-decoration: underline;
+}
+
+.nb-md img {
+  max-width: 100%;
+}
+
+.nb-md code {
+  font-family: var(--font-mono-code), ui-monospace, monospace;
+  font-size: 0.875em;
+  background: var(--code-bg);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+}
+
+.nb-md pre code {
+  background: none;
+  padding: 0;
+}
+
+.nb-md table,
+.nb-out table {
+  border-collapse: collapse;
+  font-size: 0.85em;
+  margin: 0.5em 0;
+}
+
+.nb-md th,
+.nb-md td,
+.nb-out th,
+.nb-out td {
+  border: 1px solid var(--line);
+  padding: 4px 10px;
+  text-align: right;
+}
+
+.nb-md th,
+.nb-out th {
+  background: var(--code-bg);
+  font-weight: 500;
+}
+
+.nb-code {
+  background: var(--code-bg);
+  border: 1px solid var(--line-soft);
+  border-left: 3px solid var(--brand-line);
+  border-radius: 6px;
+  padding: 10px 14px;
+  overflow-x: auto;
+}
+
+.nb-code pre,
+.nb-md pre {
+  font-family: var(--font-mono-code), ui-monospace, monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  tab-size: 4;
+}
+
+.nb-md pre {
+  background: var(--code-bg);
+  border: 1px solid var(--line-soft);
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin: 0.75em 0;
+}
+
+.nb-out {
+  margin-top: 8px;
+  font-size: 12.5px;
+  break-inside: avoid;
+}
+
+.nb-out pre {
+  font-family: var(--font-mono-code), ui-monospace, monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--ink-soft);
+  padding: 2px 0;
+}
+
+/* KaTeX draws stretchy arrows and wide hats with its own tiny <svg>s, sized in em by its
+   stylesheet; forcing height: auto on those collapses them. */
+.nb-out img,
+.nb-out svg:not(.katex *) {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Wide DataFrames scroll sideways on screen; for paper the Converter measures each one and
+   sets --nb-zoom so it shrinks to the page width instead of being cut off. */
+.nb-table {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+@media print {
+  .nb-table {
+    overflow: visible;
+  }
+  .nb-table table {
+    zoom: var(--nb-zoom, 1);
+  }
+}
+
+.nb-out-error {
+  background: #fdf2f2;
+  border: 1px solid #f3d0d0;
+  border-radius: 6px;
+  padding: 8px 12px;
+}
+
+.nb-out-error pre {
+  color: #9b2c2c;
+}
+
+.nb-fold {
+  display: block;
+  color: var(--muted);
+  font-style: italic;
+  padding: 2px 0;
+}
+
+.nb-missing {
+  display: inline-block;
+  border: 1px dashed var(--line);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.nb-tex-raw {
+  font-family: var(--font-mono-code), ui-monospace, monospace;
+  font-size: 0.875em;
+  color: var(--muted);
+  background: var(--code-bg);
+  border-radius: 4px;
+  padding: 0.15em 0.4em;
+  white-space: pre-wrap;
+}
+
+.nb-out-stderr {
+  background: #fdf6ee;
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
+/* The script preview on /ipynb-to-py: one code block standing in for the whole document. */
+.nb-script {
+  font-family: var(--font-mono-code), ui-monospace, monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  tab-size: 4;
+  color: var(--ink);
+}
+
+/* highlight.js tokens, tuned warm */
+.hljs-comment,
+.hljs-quote {
+  color: #8a827a;
+  font-style: italic;
+}
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-literal,
+.hljs-built_in {
+  color: #a0522d;
+}
+.hljs-string,
+.hljs-doctag,
+.hljs-regexp {
+  color: #4c7a3f;
+}
+.hljs-number,
+.hljs-symbol {
+  color: #1f6f8b;
+}
+.hljs-title,
+.hljs-title.function_,
+.hljs-section {
+  color: #2f5fa8;
+}
+.hljs-attr,
+.hljs-attribute,
+.hljs-variable,
+.hljs-params {
+  color: #6b4e9b;
+}
+.hljs-meta {
+  color: #8a827a;
+}
+8:X
+0:{"P":null,"c":["","py-to-ipynb"],"q":"","i":false,"f":[[["",{"children":["py-to-ipynb",{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0xms5w3cqs6oy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2qyfmejdkko0b.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"inter_5961fec6-module__B2TBaq__variable jetbrains_mono_ce39c568-module__p0u4oW__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"async":true,"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6243042545068232","crossOrigin":"anonymous"}],["$","script",null,{"async":true,"src":"/_t/s.js"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init({endpoint:\"/_t/e\"})"}}]]}],["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"[{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://pythonconverter.app/#website\",\"name\":\"PythonConverter\",\"url\":\"https://pythonconverter.app\",\"description\":\"Convert Python notebooks and scripts to PDF, HTML and more — right in your browser\",\"publisher\":{\"@id\":\"https://pythonconverter.app/#organization\"}},{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://pythonconverter.app/#organization\",\"name\":\"PythonConverter\",\"url\":\"https://pythonconverter.app\",\"logo\":\"https://pythonconverter.app/logo.png\",\"sameAs\":[\"https://github.com/wangxiaoxiang5599/ipynbtopdf\"]}]"}}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5"]}]]}]]}],{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"W1244r5wAXa9AcfwlcNRw"}
+c:I[22016,["/_next/static/chunks/2qyfmejdkko0b.js","/_next/static/chunks/2-g_be806pcqh.js","/_next/static/chunks/27gau0obin2e3.js"],""]
+d:I[51470,["/_next/static/chunks/2qyfmejdkko0b.js"],"ToolsMenu"]
+e:I[39756,["/_next/static/chunks/2qyfmejdkko0b.js"],"default"]
+f:I[37457,["/_next/static/chunks/2qyfmejdkko0b.js"],"default"]
+1f:I[97367,["/_next/static/chunks/2qyfmejdkko0b.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/2qyfmejdkko0b.js"],"MetadataBoundary"]
+22:"$Sreact.suspense"
+3:["$","header",null,{"className":"print-hide sticky top-0 z-40 border-b border-line-soft bg-white/85 backdrop-blur","children":["$","div",null,{"className":"mx-auto flex h-[72px] max-w-6xl items-center justify-between gap-3 px-5","children":[["$","$Lc",null,{"href":"/","aria-label":"PythonConverter home","className":"flex shrink-0 items-center","children":["$","span",null,{"className":"inline-flex shrink-0 items-center gap-2.5","children":[["$","span",null,{"className":"flex size-9 items-center justify-center rounded-full bg-brand shadow-[0_8px_18px_-8px_rgba(47,91,234,0.9)]","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","children":[["$","path",null,{"d":"M8 4h5a3 3 0 0 1 3 3v3H9a3 3 0 0 0-3 3v1H5a2 2 0 0 1-2-2V7a3 3 0 0 1 3-3h2z","fill":"#fff"}],["$","path",null,{"d":"M16 20h-5a3 3 0 0 1-3-3v-3h7a3 3 0 0 0 3-3v-1h1a2 2 0 0 1 2 2v5a3 3 0 0 1-3 3h-2z","fill":"#bcd0ff"}]]}]}],["$","span",null,{"className":"text-[19px] font-semibold tracking-[-0.5px] text-ink","children":["Python",["$","span",null,{"className":"text-brand","children":"Converter"}]]}]]}]}],["$","nav",null,{"aria-label":"Main navigation","className":"hidden items-center gap-1 text-[14px] font-medium text-ink-soft md:flex","children":[["$","$Ld",null,{"className":""}],[["$","$Lc","/how-to-convert-jupyter-notebook-to-pdf",{"href":"/how-to-convert-jupyter-notebook-to-pdf","className":"rounded-full px-3 py-2 hover:text-brand","children":"How to"}],["$","$Lc","/how-to-convert-jupyter-notebook-to-pdf#fix-nbconvert-pdf-errors",{"href":"/how-to-convert-jupyter-notebook-to-pdf#fix-nbconvert-pdf-errors","className":"rounded-full px-3 py-2 hover:text-brand","children":"Fix errors"}],["$","$Lc","/embed",{"href":"/embed","className":"rounded-full px-3 py-2 hover:text-brand","children":"Embed"}],["$","$Lc","/faq",{"href":"/faq","className":"rounded-full px-3 py-2 hover:text-brand","children":"FAQ"}]]]}],["$","div",null,{"className":"flex items-center gap-3","children":[["$","nav",null,{"aria-label":"Mobile navigation","className":"flex items-center text-[14px] font-medium text-ink md:hidden","children":["$","$Ld",null,{"className":"[&>div]:right-0 [&>div]:left-auto"}]}],["$","$Lc",null,{"href":"/#convert","className":"btn !px-5 !py-2 text-[13px]","children":"Get Started"}]]}]]}]}]
+4:["$","main",null,{"className":"flex-1","children":["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
+5:[["$","section",null,{"className":"print-hide mx-auto mt-24 max-w-6xl px-5","children":["$","div",null,{"className":"relative overflow-hidden rounded-[28px] bg-gradient-to-br from-[#2f5bea] to-[#1b36a8] px-8 py-14 text-center text-white sm:px-14","children":[["$","span",null,{"className":"float-chip left-[6%] top-[18%] hidden bg-white/15 sm:flex","children":".py"}],["$","span",null,{"className":"float-chip right-[7%] bottom-[16%] hidden bg-white/15 sm:flex","children":"PDF"}],["$","h2",null,{"className":"text-[30px] font-semibold tracking-[-1px] sm:text-[40px]","children":"Ready to Convert Your Python?"}],["$","p",null,{"className":"mx-auto mt-3 max-w-lg text-[16px] text-white/80","children":"It’s free and runs in your browser. Drop a notebook or script and have a clean file in seconds."}],["$","div",null,{"className":"mt-7 flex flex-wrap justify-center gap-3","children":[["$","$Lc",null,{"href":"/#convert","className":"btn !bg-white !text-brand-dark","children":"Start Converting"}],["$","$Lc",null,{"href":"/faq","className":"btn btn-ghost","children":"Read the FAQ"}]]}]]}]}],["$","footer",null,{"className":"print-hide mt-16 bg-navy text-[#aab6e8]","children":[["$","div",null,{"className":"mx-auto grid max-w-6xl gap-10 px-5 py-12 sm:grid-cols-[1.4fr_1fr_1fr_1fr]","children":[["$","div",null,{"children":[["$","$Lc",null,{"href":"/","aria-label":"PythonConverter home","children":["$","span",null,{"className":"inline-flex shrink-0 items-center gap-2.5","children":[["$","span",null,{"className":"flex size-9 items-center justify-center rounded-full bg-brand shadow-[0_8px_18px_-8px_rgba(47,91,234,0.9)]","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","children":[["$","path",null,{"d":"M8 4h5a3 3 0 0 1 3 3v3H9a3 3 0 0 0-3 3v1H5a2 2 0 0 1-2-2V7a3 3 0 0 1 3-3h2z","fill":"#fff"}],["$","path",null,{"d":"M16 20h-5a3 3 0 0 1-3-3v-3h7a3 3 0 0 0 3-3v-1h1a2 2 0 0 1 2 2v5a3 3 0 0 1-3 3h-2z","fill":"#bcd0ff"}]]}]}],["$","span",null,{"className":"text-[19px] font-semibold tracking-[-0.5px] text-white","children":["Python",["$","span",null,{"className":"text-[#9db4ff]","children":"Converter"}]]}]]}]}],["$","p",null,{"className":"mt-3 max-w-xs text-[14px] leading-relaxed text-[#aab6e8]","children":"Your gateway to Python file conversion. Notebooks, scripts and exports, handled locally in your browser with no account or installation."}]]}],[["$","div","Tools",{"children":[["$","p",null,{"className":"text-[14px] font-semibold text-white","children":"Tools"}],["$","ul",null,{"className":"mt-3 space-y-2 text-[14px] text-[#aab6e8]","children":[["$","li","/",{"children":["$","$Lc",null,{"href":"/","className":"hover:text-white","children":"ipynb to PDF"}]}],["$","li","/ipynb-to-html",{"children":["$","$Lc",null,{"href":"/ipynb-to-html","className":"hover:text-white","children":"ipynb to HTML"}]}],["$","li","/ipynb-to-py",{"children":["$","$Lc",null,{"href":"/ipynb-to-py","className":"hover:text-white","children":"ipynb to PY"}]}],["$","li","/py-to-ipynb",{"children":["$","$Lc",null,{"href":"/py-to-ipynb","className":"hover:text-white","children":"PY to ipynb"}]}],["$","li","/ipynb-viewer",{"children":["$","$Lc",null,{"href":"/ipynb-viewer","className":"hover:text-white","children":"ipynb viewer"}]}],["$","li","/colab-to-pdf",{"children":["$","$Lc",null,{"href":"/colab-to-pdf","className":"hover:text-white","children":"Colab to PDF"}]}]]}]]}],["$","div","Guides",{"children":[["$","p",null,{"className":"text-[14px] font-semibold text-white","children":"Guides"}],["$","ul",null,{"className":"mt-3 space-y-2 text-[14px] text-[#aab6e8]","children":[["$","li","/how-to-convert-jupyter-notebook-to-pdf",{"children":["$","$Lc",null,{"href":"/how-to-convert-jupyter-notebook-to-pdf","className":"hover:text-white","children":"How to convert a notebook to PDF"}]}],["$","li","/how-to-convert-jupyter-notebook-to-pdf#fix-nbconvert-pdf-errors",{"children":["$","$Lc",null,{"href":"/how-to-convert-jupyter-notebook-to-pdf#fix-nbconvert-pdf-errors","className":"hover:text-white","children":"Fix nbconvert PDF errors"}]}],["$","li","/faq",{"children":["$","$Lc",null,{"href":"/faq","className":"hover:text-white","children":"FAQ"}]}]]}]]}],["$","div","Project",{"children":["$L10","$L11"]}]]]}],"$L12"]}]]
+6:["$","$1","c",{"children":[null,["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:Tace,[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PythonConverter — PY to IPYNB","applicationCategory":"DeveloperApplication","operatingSystem":"Any","url":"https://pythonconverter.app/py-to-ipynb","description":"Free browser-based converter that turns Python scripts into Jupyter notebooks without uploading them.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://opensource.org/licenses/MIT","sameAs":"https://github.com/wangxiaoxiang5599/ipynbtopdf"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is my script uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. The file is read and converted by JavaScript on your own computer. There is no server to send it to."}},{"@type":"Question","name":"Does it run my code?","acceptedAnswer":{"@type":"Answer","text":"No. The notebook has your code in cells and no outputs, exactly like a notebook nobody has run yet. Open it in Jupyter, Colab or VS Code and run the cells to get the outputs."}},{"@type":"Question","name":"How do I choose where the cells start?","acceptedAnswer":{"@type":"Answer","text":"Put a # %% line where you want each cell to begin, and # %% [markdown] above comment lines that should be text. VS Code, Spyder and PyCharm already treat those lines as cells, so the script stays a normal script."}},{"@type":"Question","name":"What happens to %matplotlib and get_ipython() lines?","acceptedAnswer":{"@type":"Answer","text":"They go back to the magics they were. Scripts exported from a notebook carry them either commented out (# %matplotlib inline) or rewritten by nbconvert (get_ipython().run_line_magic('matplotlib', 'inline')); both become %matplotlib inline again, and !pip lines likewise. Choose Leave as written to keep the script's lines untouched."}},{"@type":"Question","name":"Can I convert a notebook back to a script?","acceptedAnswer":{"@type":"Answer","text":"Yes, with the ipynb to py converter on this site. It writes # %% markers, so a script from there comes back here with the same cells."}},{"@type":"Question","name":"How do I open the .ipynb in Colab?","acceptedAnswer":{"@type":"Answer","text":"In Colab, File → Upload notebook, then choose the downloaded file. In Jupyter or JupyterLab, open it from the file browser; in VS Code, open it like any file."}},{"@type":"Question","name":"Does it work with R or Julia scripts?","acceptedAnswer":{"@type":"Answer","text":"Not yet. The notebook is written for a Python 3 kernel, so only Python scripts are converted as they should be."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No account, no watermark, no file limit. The code is open source under the MIT licence."}}]}]7:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$13"}}],["$","div",null,{"className":"mx-auto max-w-6xl px-5","children":[["$","section",null,{"className":"pt-12 pb-10 text-center sm:pt-16","children":[["$","h1",null,{"className":"text-[34px] leading-[1.15] font-semibold text-ink sm:text-[42px] sm:leading-[52px]","children":"Convert py to ipynb"}],["$","p",null,{"className":"mx-auto mt-3 max-w-2xl text-[19px] leading-snug text-ink-soft sm:text-[22px] sm:leading-8","children":"Turn a Python script into a Jupyter notebook in your browser. Free, and the file never leaves your computer."}]]}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}]],["$L1c","$L1d"],"$L1e"]}]
+9:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$22",null,{"name":"Next.Metadata","children":"$L23"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0xms5w3cqs6oy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+24:I[37264,["/_next/static/chunks/2qyfmejdkko0b.js","/_next/static/chunks/2-g_be806pcqh.js","/_next/static/chunks/27gau0obin2e3.js"],"PyToIpynb"]
+25:I[97367,["/_next/static/chunks/2qyfmejdkko0b.js"],"OutletBoundary"]
+8:C
+10:["$","p",null,{"className":"text-[14px] font-semibold text-white","children":"Project"}]
+11:["$","ul",null,{"className":"mt-3 space-y-2 text-[14px] text-[#aab6e8]","children":[["$","li","/privacy",{"children":["$","$Lc",null,{"href":"/privacy","className":"hover:text-white","children":"Privacy details"}]}],["$","li","/embed",{"children":["$","$Lc",null,{"href":"/embed","className":"hover:text-white","children":"Embed the converter"}]}],["$","li","https://github.com/wangxiaoxiang5599/ipynbtopdf",{"children":["$","$Lc",null,{"href":"https://github.com/wangxiaoxiang5599/ipynbtopdf","className":"hover:text-white","children":"Source on GitHub"}]}],["$","li","https://github.com/wangxiaoxiang5599/ipynbtopdf/blob/master/LICENSE",{"children":["$","$Lc",null,{"href":"https://github.com/wangxiaoxiang5599/ipynbtopdf/blob/master/LICENSE","className":"hover:text-white","children":"MIT licence"}]}],["$","li","https://github.com/wangxiaoxiang5599/ipynbtopdf/issues",{"children":["$","$Lc",null,{"href":"https://github.com/wangxiaoxiang5599/ipynbtopdf/issues","className":"hover:text-white","children":"Report a problem"}]}],["$","li","mailto:hello@pythonconverter.app",{"children":["$","$Lc",null,{"href":"mailto:hello@pythonconverter.app","className":"hover:text-white","children":"hello@pythonconverter.app"}]}]]}]
+12:["$","div",null,{"className":"border-t border-white/10","children":["$","p",null,{"className":"mx-auto max-w-6xl px-5 py-5 text-[13px] text-[#8795cf]","children":["© ",2026," PythonConverter · An independent open-source project. Not affiliated with Project Jupyter or Google Colab."]}]}]
+14:["$","section",null,{"children":["$","$L24",null,{}]}]
+15:["$","section",null,{"className":"mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-x-8 gap-y-3 text-[15px] text-ink-soft","children":[["$","span","No upload",{"className":"inline-flex items-center gap-2","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"}]}],"No upload"]}],["$","span","No account",{"className":"inline-flex items-center gap-2","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-8 9a8 8 0 0 1 16 0"}]}],"No account"]}],["$","span","No install",{"className":"inline-flex items-center gap-2","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M13 2 4 14h7l-1 8 9-12h-7l1-8Z"}]}],"No install"]}],["$","span","Open source",{"className":"inline-flex items-center gap-2","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"m8 7-5 5 5 5m8-10 5 5-5 5m-3-12-2 14"}]}],["$","a",null,{"href":"https://github.com/wangxiaoxiang5599/ipynbtopdf","className":"hover:text-brand","children":"Open source"}]]}]]}]
+16:["$","section",null,{"className":"mt-28","children":[["$","div",null,{"className":"text-center","children":[["$","h2",null,{"className":"text-[30px] font-semibold text-ink sm:text-[34px]","children":"Where the cells come from"}],["$","p",null,{"className":"mx-auto mt-3 max-w-2xl text-[17px] leading-relaxed text-ink-soft","children":["A ",["$","code",null,{"className":"font-mono text-[15px]","children":".py"}]," file is one long run of code, and a notebook is a list of cells, so the only real question is where to cut. Many scripts already say: they came out of a notebook or an editor that marks cells with a comment. The converter looks for those marks first."]}]]}],["$","div",null,{"className":"mt-10 grid gap-5 sm:grid-cols-3","children":[["$","div","# %% markers",{"className":"card","children":[["$","h3",null,{"className":"font-mono text-[18px] font-medium text-ink","children":"# %% markers"}],["$","p",null,{"className":"mt-1.5 text-[14px] leading-relaxed text-muted","children":"The convention VS Code, Spyder, PyCharm and Jupytext share. Each marker starts a cell; # %% [markdown] starts a Markdown cell made from the comment lines under it."}],["$","pre",null,{"className":"mt-4 overflow-x-auto rounded-lg border border-line-soft bg-page px-3 py-2.5 font-mono text-[12px] leading-relaxed text-ink-soft","children":"# %% [markdown]\n# ## Load the data\n\n# %%\ndf = pd.read_csv(\"x.csv\")"}]]}],["$","div","# In[ ]: markers",{"className":"card","children":[["$","h3",null,{"className":"font-mono text-[18px] font-medium text-ink","children":"# In[ ]: markers"}],["$","p",null,{"className":"mt-1.5 text-[14px] leading-relaxed text-muted","children":"What jupyter nbconvert --to script writes. Each marker is a code cell; the comment blocks between cells were Markdown cells and become Markdown again."}],["$","pre",null,{"className":"mt-4 overflow-x-auto rounded-lg border border-line-soft bg-page px-3 py-2.5 font-mono text-[12px] leading-relaxed text-ink-soft","children":"# ## Load the data\n\n# In[2]:\n\n\ndf = pd.read_csv(\"x.csv\")"}]]}],["$","div","Neither",{"className":"card","children":[["$","h3",null,{"className":"font-mono text-[18px] font-medium text-ink","children":"Neither"}],["$","p",null,{"className":"mt-1.5 text-[14px] leading-relaxed text-muted","children":"A new cell wherever two blank lines sit at the top level, which in a PEP 8 script is between functions and classes. A module docstring becomes the opening Markdown."}],["$","pre",null,{"className":"mt-4 overflow-x-auto rounded-lg border border-line-soft bg-page px-3 py-2.5 font-mono text-[12px] leading-relaxed text-ink-soft","children":"import pandas as pd\n\n\ndef load(path):\n    return pd.read_csv(path)"}]]}]]}]]}]
+17:["$","section",null,{"className":"mt-24 text-center","children":[["$","h2",null,{"className":"text-[30px] font-semibold text-ink sm:text-[34px]","children":"How to convert a Python script to a Jupyter notebook"}],["$","ol",null,{"className":"mt-10 grid gap-5 text-left sm:grid-cols-3","children":[["$","li","Open the script",{"className":"card","children":[["$","span",null,{"className":"flex size-10 items-center justify-center rounded-full bg-brand text-[17px] font-semibold text-white","children":1}],["$","h3",null,{"className":"mt-5 text-[20px] font-medium text-ink","children":"Open the script"}],["$","p",null,{"className":"mt-1.5 text-[14px] leading-relaxed text-muted","children":"Choose a .py file, drop it on the page, or paste the code. Nothing is installed and nothing is uploaded."}]]}],["$","li","Check the cells",{"className":"card","children":[["$","span",null,{"className":"flex size-10 items-center justify-center rounded-full bg-brand text-[17px] font-semibold text-white","children":2}],["$","h3",null,{"className":"mt-5 text-[20px] font-medium text-ink","children":"Check the cells"}],["$","p",null,{"className":"mt-1.5 text-[14px] leading-relaxed text-muted","children":"The notebook is shown cell by cell as Jupyter would show it. Switch how cells are split if the automatic choice isn't what you want."}]]}],["$","li","Download .ipynb",{"className":"card","children":[["$","span",null,{"className":"flex size-10 items-center justify-center rounded-full bg-brand text-[17px] font-semibold text-white","children":3}],["$","h3",null,{"className":"mt-5 text-[20px] font-medium text-ink","children":"Download .ipynb"}],["$","p",null,{"className":"mt-1.5 text-[14px] leading-relaxed text-muted","children":"The notebook is written straight to disk. Or send it on to the viewer, or to the PDF or HTML converter, already loaded."}]]}]]}]]}]
+18:["$","section",null,{"className":"mt-24","children":[["$","div",null,{"className":"text-center","children":[["$","h2",null,{"className":"text-[30px] font-semibold text-ink sm:text-[34px]","children":"Four ways to turn a .py into a notebook"}],["$","p",null,{"className":"mx-auto mt-3 max-w-2xl text-[17px] leading-relaxed text-ink-soft","children":"They all end with your code in cells. They differ on how the cuts are found, whether comments can become text, and what happens to the IPython lines a notebook export left behind."}]]}],["$","div",null,{"className":"mt-10 overflow-x-auto rounded-2xl border border-line bg-surface","children":["$","table",null,{"className":"w-full min-w-[760px] text-left text-[15px]","children":[["$","thead",null,{"className":"text-muted","children":["$","tr",null,{"className":"border-b border-line","children":[["$","th",null,{"className":"px-5 py-4 font-medium","children":"Method"}],["$","th",null,{"className":"px-5 py-4 font-medium","children":"Needs installing"}],["$","th",null,{"className":"px-5 py-4 font-medium","children":"Cells split at"}],["$","th",null,{"className":"px-5 py-4 font-medium","children":"Markdown cells"}],["$","th",null,{"className":"px-5 py-4 font-medium","children":"%magics"}]]}]}],["$","tbody",null,{"className":"divide-y divide-line-soft","children":[["$","tr","This converter",{"className":"bg-brand-soft","children":[["$","td",null,{"className":"px-5 py-4 font-medium text-ink","children":"This converter"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Nothing"}],["$","td",null,{"className":"px-5 py-4 font-mono text-[13px] text-ink-soft","children":"# %%, # In[ ]: or blank lines"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"From # %% [markdown] and nbconvert comments"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Restored"}]]}],["$","tr","Jupytext",{"className":"$undefined","children":[["$","td",null,{"className":"px-5 py-4 font-medium text-ink","children":"Jupytext"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Python + jupytext"}],["$","td",null,{"className":"px-5 py-4 font-mono text-[13px] text-ink-soft","children":"# %% and several other formats"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"From # %% [markdown]"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Restored"}]]}],["$","tr","VS Code",{"className":"$undefined","children":[["$","td",null,{"className":"px-5 py-4 font-medium text-ink","children":"VS Code"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"VS Code + Python and Jupyter extensions"}],["$","td",null,{"className":"px-5 py-4 font-mono text-[13px] text-ink-soft","children":"# %%"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"From # %% [markdown]"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"As written"}]]}],["$","tr","Paste into Jupyter",{"className":"$undefined","children":[["$","td",null,{"className":"px-5 py-4 font-medium text-ink","children":"Paste into Jupyter"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Jupyter"}],["$","td",null,{"className":"px-5 py-4 font-mono text-[13px] text-ink-soft","children":"By hand"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"By hand"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"As written"}]]}]]}]]}]}],["$","div",null,{"className":"mx-auto mt-8 max-w-3xl text-[16px] leading-relaxed text-ink-soft","children":[["$","p",null,{"children":"The command-line route, for when you have Python anyway:"}],["$","pre",null,{"className":"mt-3 overflow-x-auto rounded-lg border border-line-soft bg-surface px-4 py-3 font-mono text-[14px] text-ink","children":["pip install jupytext","\n","jupytext --to notebook script.py"]}],["$","p",null,{"className":"mt-3","children":["Jupytext reads the same ",["$","code",null,{"className":"font-mono text-[14px]","children":"# %%"}]," ","markers, so a script that converts well here converts the same way there, and a notebook from either goes back to the same script."]}]]}]]}]
+19:["$","section",null,{"className":"mt-24 text-center","children":[["$","h2",null,{"className":"text-[30px] font-semibold text-ink sm:text-[34px]","children":"What the notebook is for"}],["$","div",null,{"className":"mt-10 grid gap-5 text-left sm:grid-cols-3","children":[["$","div","Run it in Colab",{"className":"card","children":[["$","h3",null,{"className":"text-[20px] font-medium text-ink","children":"Run it in Colab"}],["$","p",null,{"className":"mt-1.5 text-[14px] leading-relaxed text-muted","children":"Colab opens notebooks, not scripts. Convert, then in Colab choose File → Upload notebook and pick the .ipynb."}]]}],["$","div","Run it a piece at a time",{"className":"card","children":[["$","h3",null,{"className":"text-[20px] font-medium text-ink","children":"Run it a piece at a time"}],["$","p",null,{"className":"mt-1.5 text-[14px] leading-relaxed text-muted","children":"A long script becomes cells you can run, change and rerun one at a time, keeping the variables from the cells before."}]]}],["$","div","Hand in a notebook",{"className":"card","children":[["$","h3",null,{"className":"text-[20px] font-medium text-ink","children":"Hand in a notebook"}],["$","p",null,{"className":"mt-1.5 text-[14px] leading-relaxed text-muted","children":"Some courses and reviewers want an .ipynb. Comments marked as Markdown become proper text cells between the code."}]]}]]}],["$","p",null,{"className":"mt-8 text-[16px] text-ink-soft","children":["Going the other way?"," ",["$","$Lc",null,{"href":"/ipynb-to-py","className":"font-medium text-brand-dark hover:underline","children":"Convert ipynb to py"}]," · ",["$","$Lc",null,{"href":"/ipynb-viewer","className":"font-medium text-brand-dark hover:underline","children":"View a notebook online"}]," · ",["$","$Lc",null,{"href":"/","className":"font-medium text-brand-dark hover:underline","children":"Convert a notebook to PDF"}]]}]]}]
+27:I[27201,["/_next/static/chunks/2qyfmejdkko0b.js"],"IconMark"]
+1a:["$","section",null,{"className":"mt-24","children":["$","div",null,{"className":"card mx-auto max-w-3xl sm:p-10","children":[["$","h2",null,{"className":"text-[26px] font-semibold text-ink sm:text-[30px]","children":"How it works, and why you can trust it"}],["$","div",null,{"className":"mt-4 space-y-4 text-[16px] leading-relaxed text-ink-soft","children":[["$","p",null,{"children":"The converter is JavaScript running in this page. It reads the script as text, finds the cell boundaries, and writes standard nbformat 4 JSON with a Python 3 kernel; the preview uses the same renderer as the rest of this site. There is no upload endpoint, so the file cannot leave your machine."}],["$","p",null,{"children":[["$","a",null,{"href":"https://github.com/wangxiaoxiang5599/ipynbtopdf","className":"font-medium text-brand-dark hover:underline","children":"The source is on GitHub"}]," ","under the MIT licence."]}]]}]]}]}]
+1b:["$","section",null,{"className":"mt-24","children":[["$","h2",null,{"className":"text-center text-[30px] font-semibold text-ink sm:text-[34px]","children":"Questions"}],["$","dl",null,{"className":"mx-auto mt-10 max-w-3xl divide-y divide-line-soft rounded-2xl border border-line bg-surface px-6 sm:px-8","children":[["$","div","Is my script uploaded?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"Is my script uploaded?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"No. The file is read and converted by JavaScript on your own computer. There is no server to send it to."}]]}],["$","div","Does it run my code?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"Does it run my code?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"No. The notebook has your code in cells and no outputs, exactly like a notebook nobody has run yet. Open it in Jupyter, Colab or VS Code and run the cells to get the outputs."}]]}],["$","div","How do I choose where the cells start?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"How do I choose where the cells start?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"Put a # %% line where you want each cell to begin, and # %% [markdown] above comment lines that should be text. VS Code, Spyder and PyCharm already treat those lines as cells, so the script stays a normal script."}]]}],["$","div","What happens to %matplotlib and get_ipython() lines?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"What happens to %matplotlib and get_ipython() lines?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"They go back to the magics they were. Scripts exported from a notebook carry them either commented out (# %matplotlib inline) or rewritten by nbconvert (get_ipython().run_line_magic('matplotlib', 'inline')); both become %matplotlib inline again, and !pip lines likewise. Choose Leave as written to keep the script's lines untouched."}]]}],["$","div","Can I convert a notebook back to a script?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"Can I convert a notebook back to a script?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"Yes, with the ipynb to py converter on this site. It writes # %% markers, so a script from there comes back here with the same cells."}]]}],["$","div","How do I open the .ipynb in Colab?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"How do I open the .ipynb in Colab?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"In Colab, File → Upload notebook, then choose the downloaded file. In Jupyter or JupyterLab, open it from the file browser; in VS Code, open it like any file."}]]}],["$","div","Does it work with R or Julia scripts?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"Does it work with R or Julia scripts?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"Not yet. The notebook is written for a Python 3 kernel, so only Python scripts are converted as they should be."}]]}],["$","div","Is it free?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"Is it free?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"Yes. No account, no watermark, no file limit. The code is open source under the MIT licence."}]]}]]}]]}]
+1c:["$","script","script-0",{"src":"/_next/static/chunks/2-g_be806pcqh.js","async":true,"nonce":"$undefined"}]
+1d:["$","script","script-1",{"src":"/_next/static/chunks/27gau0obin2e3.js","async":true,"nonce":"$undefined"}]
+1e:["$","$L25",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+23:[["$","title","0",{"children":"PY to IPYNB Converter — Python script to Jupyter notebook, free"}],["$","meta","1",{"name":"description","content":"Convert a Python script (.py) to a Jupyter notebook (.ipynb) in your browser. Cells split at # %% markers or blank lines, comments become Markdown. No upload."}],["$","link","2",{"rel":"canonical","href":"https://pythonconverter.app/py-to-ipynb"}],["$","meta","3",{"name":"saashub-verification","content":"ll5x04t5cm0v"}],["$","meta","4",{"property":"og:title","content":"PY to IPYNB Converter — Python script to Jupyter notebook, free"}],["$","meta","5",{"property":"og:description","content":"Convert a Python script (.py) to a Jupyter notebook (.ipynb) in your browser. Cells split at # %% markers or blank lines, comments become Markdown. No upload."}],["$","meta","6",{"property":"og:url","content":"https://pythonconverter.app/py-to-ipynb"}],["$","meta","7",{"property":"og:site_name","content":"PythonConverter"}],["$","meta","8",{"property":"og:image","content":"https://pythonconverter.app/og.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"PythonConverter"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"PY to IPYNB Converter — Python script to Jupyter notebook, free"}],["$","meta","15",{"name":"twitter:description","content":"Convert a Python script (.py) to a Jupyter notebook (.ipynb) in your browser. Cells split at # %% markers or blank lines, comments become Markdown. No upload."}],["$","meta","16",{"name":"twitter:image","content":"https://pythonconverter.app/og.png"}],["$","link","17",{"rel":"icon","href":"/favicon.ico?favicon.27snbuw6e-plq.ico","sizes":"64x64","type":"image/x-icon"}],["$","link","18",{"rel":"icon","href":"/icon.png?icon.3o5_j90b97nv3.png","sizes":"64x64","type":"image/png"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.21p7iknahcw3s.png","sizes":"180x180","type":"image/png"}],["$","$L27","20",{}]]
+26:null

@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:I[80561,["/_next/static/chunks/2qyfmejdkko0b.js","/_next/static/chunks/10tal3lv9ag09.js"],"EmbedCode"]
+3:I[97367,["/_next/static/chunks/2qyfmejdkko0b.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[97367,["/_next/static/chunks/2qyfmejdkko0b.js"],"ViewportBoundary"]
+9:I[97367,["/_next/static/chunks/2qyfmejdkko0b.js"],"MetadataBoundary"]
+7:X
+1d:X
+1d:C
+0:{"buildId":"W1244r5wAXa9AcfwlcNRw","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto max-w-5xl px-5 py-12 sm:py-16","children":[["$","section",null,{"className":"text-center","children":[["$","p",null,{"className":"mb-3 text-[11px] font-semibold tracking-[0.16em] text-muted uppercase","children":"For docs, courses and developer sites"}],["$","h1",null,{"className":"text-[34px] leading-tight font-semibold tracking-tight text-ink sm:text-[46px]","children":"Embed a Jupyter notebook to PDF converter"}],["$","p",null,{"className":"mx-auto mt-4 max-w-2xl text-[17px] leading-relaxed text-ink-soft","children":["Give readers a way to turn an ",["$","code",null,{"children":".ipynb"}]," file into a PDF without leaving your page. The notebook is read in their browser and is never uploaded anywhere."]}]]}],["$","section",null,{"className":"card mx-auto mt-10 max-w-3xl","children":[["$","h2",null,{"className":"text-[22px] font-semibold text-ink","children":"1. Copy the iframe"}],["$","p",null,{"className":"mb-4 mt-2 text-[15px] leading-relaxed text-ink-soft","children":"Paste this HTML into the page where you want the converter. The frame fills its container and starts at 640 pixels tall; visitors can scroll inside it while previewing a long notebook."}],["$","$L2",null,{}]]}],["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"mb-4 text-center text-[22px] font-semibold text-ink","children":"Preview"}],["$","iframe",null,{"src":"https://pythonconverter.app/embed/widget","title":"Jupyter notebook to PDF converter preview","width":"100%","height":"640","loading":"lazy","referrerPolicy":"strict-origin-when-cross-origin","className":"block w-full rounded-2xl border border-line bg-bg"}]]}],["$","section",null,{"className":"card mx-auto mt-12 max-w-3xl","children":[["$","h2",null,{"className":"text-[22px] font-semibold text-ink","children":"What visitors can do"}],["$","p",null,{"className":"mt-3 text-[15px] leading-relaxed text-ink-soft","children":"They can choose a notebook from their device, preview saved text, code, equations and plots, then use the browser print dialog to save a PDF. No Python, TeX installation or account is needed. Interactive widgets still need a saved static image because a PDF cannot preserve their interaction."}],["$","p",null,{"className":"mt-3 text-[15px] leading-relaxed text-ink-soft","children":["The widget includes a visible “Powered by PythonConverter” attribution. Its link is marked nofollow: readers can still visit the converter, but the embed is not intended to pass search ranking credit. For a standalone converter or more information about local processing, visit ",["$","a",null,{"href":"https://pythonconverter.app","className":"font-medium text-brand-dark underline underline-offset-2","children":"pythonconverter.app"}],"."]}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/10tal3lv9ag09.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Embed a Jupyter Notebook to PDF Converter"}],["$","meta","1",{"name":"description","content":"Add a free, browser-based Jupyter notebook to PDF converter to a course, documentation page, or developer site with one iframe."}],["$","link","2",{"rel":"canonical","href":"https://pythonconverter.app/embed"}],["$","meta","3",{"name":"saashub-verification","content":"ll5x04t5cm0v"}],["$","meta","4",{"property":"og:title","content":"Embed a Jupyter Notebook to PDF Converter"}],["$","meta","5",{"property":"og:description","content":"Add a free, browser-based Jupyter notebook to PDF converter to a course, documentation page, or developer site with one iframe."}],"$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18"]}]}]}],"$L19"]}],"isPartial":"$@1a","staleTime":"$7","varyParams":null},{"rsc":"$L1b","isPartial":"$@1c","staleTime":"$7","varyParams":"$1d"}],"isUpgradeableISRFallback":false,"a":"$@1e","rootVaryParams":null,"needsRuntimeRequest":"$@1f"}
+20:I[27201,["/_next/static/chunks/2qyfmejdkko0b.js"],"IconMark"]
+21:I[39756,["/_next/static/chunks/2qyfmejdkko0b.js"],"default"]
+22:I[37457,["/_next/static/chunks/2qyfmejdkko0b.js"],"default"]
+5:null
+a:["$","meta","6",{"property":"og:url","content":"https://pythonconverter.app"}]
+b:["$","meta","7",{"property":"og:site_name","content":"PythonConverter"}]
+c:["$","meta","8",{"property":"og:image","content":"https://pythonconverter.app/og.png"}]
+d:["$","meta","9",{"property":"og:image:width","content":"1200"}]
+e:["$","meta","10",{"property":"og:image:height","content":"630"}]
+f:["$","meta","11",{"property":"og:image:alt","content":"Convert ipynb to PDF"}]
+10:["$","meta","12",{"property":"og:type","content":"website"}]
+11:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+12:["$","meta","14",{"name":"twitter:title","content":"Embed a Jupyter Notebook to PDF Converter"}]
+13:["$","meta","15",{"name":"twitter:description","content":"Add a free, browser-based Jupyter notebook to PDF converter to a course, documentation page, or developer site with one iframe."}]
+14:["$","meta","16",{"name":"twitter:image","content":"https://pythonconverter.app/og.png"}]
+15:["$","link","17",{"rel":"icon","href":"/favicon.ico?favicon.27snbuw6e-plq.ico","sizes":"64x64","type":"image/x-icon"}]
+16:["$","link","18",{"rel":"icon","href":"/icon.png?icon.3o5_j90b97nv3.png","sizes":"64x64","type":"image/png"}]
+17:["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.21p7iknahcw3s.png","sizes":"180x180","type":"image/png"}]
+18:["$","$L20","20",{}]
+19:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1b:["$","$1","c",{"children":[null,["$","$L21",null,{"parallelRouterKey":"children","template":["$","$L22",null,{}]}]]}]
+1f:true
+7:300
+7:C
+1e:0
+1a:"$undefined"
+1c:"$undefined"
+6:"$undefined"

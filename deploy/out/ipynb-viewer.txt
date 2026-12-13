@@ -1,0 +1,310 @@
+1:"$Sreact.fragment"
+a:I[68027,["/_next/static/chunks/2qyfmejdkko0b.js"],"default",1]
+:HL["/_next/static/chunks/0xms5w3cqs6oy.css","style"]
+:HL["/_next/static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:T11a8,
+/* ---- rendered notebook document ---- */
+
+.nb-doc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.nb-cell + .nb-cell {
+  margin-top: 1.25rem;
+}
+
+.nb-prompt {
+  font-family: var(--font-mono-code), ui-monospace, monospace;
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.nb-md h1,
+.nb-md h2,
+.nb-md h3,
+.nb-md h4 {
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 1.25em 0 0.5em;
+  break-after: avoid;
+  scroll-margin-top: 80px;
+}
+
+.nb-md h1 {
+  font-size: 1.75em;
+}
+.nb-md h2 {
+  font-size: 1.4em;
+}
+.nb-md h3 {
+  font-size: 1.15em;
+}
+.nb-md h4 {
+  font-size: 1em;
+}
+.nb-md > *:first-child {
+  margin-top: 0;
+}
+
+.nb-md p {
+  margin: 0.75em 0;
+}
+
+.nb-md ul,
+.nb-md ol {
+  margin: 0.75em 0;
+  padding-left: 1.5em;
+}
+
+.nb-md ul {
+  list-style: disc;
+}
+.nb-md ol {
+  list-style: decimal;
+}
+
+.nb-md blockquote {
+  border-left: 3px solid var(--line);
+  padding-left: 0.9em;
+  color: var(--muted);
+  margin: 0.75em 0;
+}
+
+.nb-md a {
+  color: var(--brand-dark);
+  text-decoration: underline;
+}
+
+.nb-md img {
+  max-width: 100%;
+}
+
+.nb-md code {
+  font-family: var(--font-mono-code), ui-monospace, monospace;
+  font-size: 0.875em;
+  background: var(--code-bg);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+}
+
+.nb-md pre code {
+  background: none;
+  padding: 0;
+}
+
+.nb-md table,
+.nb-out table {
+  border-collapse: collapse;
+  font-size: 0.85em;
+  margin: 0.5em 0;
+}
+
+.nb-md th,
+.nb-md td,
+.nb-out th,
+.nb-out td {
+  border: 1px solid var(--line);
+  padding: 4px 10px;
+  text-align: right;
+}
+
+.nb-md th,
+.nb-out th {
+  background: var(--code-bg);
+  font-weight: 500;
+}
+
+.nb-code {
+  background: var(--code-bg);
+  border: 1px solid var(--line-soft);
+  border-left: 3px solid var(--brand-line);
+  border-radius: 6px;
+  padding: 10px 14px;
+  overflow-x: auto;
+}
+
+.nb-code pre,
+.nb-md pre {
+  font-family: var(--font-mono-code), ui-monospace, monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  tab-size: 4;
+}
+
+.nb-md pre {
+  background: var(--code-bg);
+  border: 1px solid var(--line-soft);
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin: 0.75em 0;
+}
+
+.nb-out {
+  margin-top: 8px;
+  font-size: 12.5px;
+  break-inside: avoid;
+}
+
+.nb-out pre {
+  font-family: var(--font-mono-code), ui-monospace, monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--ink-soft);
+  padding: 2px 0;
+}
+
+/* KaTeX draws stretchy arrows and wide hats with its own tiny <svg>s, sized in em by its
+   stylesheet; forcing height: auto on those collapses them. */
+.nb-out img,
+.nb-out svg:not(.katex *) {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Wide DataFrames scroll sideways on screen; for paper the Converter measures each one and
+   sets --nb-zoom so it shrinks to the page width instead of being cut off. */
+.nb-table {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+@media print {
+  .nb-table {
+    overflow: visible;
+  }
+  .nb-table table {
+    zoom: var(--nb-zoom, 1);
+  }
+}
+
+.nb-out-error {
+  background: #fdf2f2;
+  border: 1px solid #f3d0d0;
+  border-radius: 6px;
+  padding: 8px 12px;
+}
+
+.nb-out-error pre {
+  color: #9b2c2c;
+}
+
+.nb-fold {
+  display: block;
+  color: var(--muted);
+  font-style: italic;
+  padding: 2px 0;
+}
+
+.nb-missing {
+  display: inline-block;
+  border: 1px dashed var(--line);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.nb-tex-raw {
+  font-family: var(--font-mono-code), ui-monospace, monospace;
+  font-size: 0.875em;
+  color: var(--muted);
+  background: var(--code-bg);
+  border-radius: 4px;
+  padding: 0.15em 0.4em;
+  white-space: pre-wrap;
+}
+
+.nb-out-stderr {
+  background: #fdf6ee;
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
+/* The script preview on /ipynb-to-py: one code block standing in for the whole document. */
+.nb-script {
+  font-family: var(--font-mono-code), ui-monospace, monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  tab-size: 4;
+  color: var(--ink);
+}
+
+/* highlight.js tokens, tuned warm */
+.hljs-comment,
+.hljs-quote {
+  color: #8a827a;
+  font-style: italic;
+}
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-literal,
+.hljs-built_in {
+  color: #a0522d;
+}
+.hljs-string,
+.hljs-doctag,
+.hljs-regexp {
+  color: #4c7a3f;
+}
+.hljs-number,
+.hljs-symbol {
+  color: #1f6f8b;
+}
+.hljs-title,
+.hljs-title.function_,
+.hljs-section {
+  color: #2f5fa8;
+}
+.hljs-attr,
+.hljs-attribute,
+.hljs-variable,
+.hljs-params {
+  color: #6b4e9b;
+}
+.hljs-meta {
+  color: #8a827a;
+}
+8:X
+0:{"P":null,"c":["","ipynb-viewer"],"q":"","i":false,"f":[[["",{"children":["ipynb-viewer",{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0xms5w3cqs6oy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2qyfmejdkko0b.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"inter_5961fec6-module__B2TBaq__variable jetbrains_mono_ce39c568-module__p0u4oW__variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"async":true,"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6243042545068232","crossOrigin":"anonymous"}],["$","script",null,{"async":true,"src":"/_t/s.js"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init({endpoint:\"/_t/e\"})"}}]]}],["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"[{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://pythonconverter.app/#website\",\"name\":\"PythonConverter\",\"url\":\"https://pythonconverter.app\",\"description\":\"Convert Python notebooks and scripts to PDF, HTML and more — right in your browser\",\"publisher\":{\"@id\":\"https://pythonconverter.app/#organization\"}},{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://pythonconverter.app/#organization\",\"name\":\"PythonConverter\",\"url\":\"https://pythonconverter.app\",\"logo\":\"https://pythonconverter.app/logo.png\",\"sameAs\":[\"https://github.com/wangxiaoxiang5599/ipynbtopdf\"]}]"}}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5"]}]]}]]}],{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"W1244r5wAXa9AcfwlcNRw"}
+c:I[22016,["/_next/static/chunks/2qyfmejdkko0b.js","/_next/static/chunks/3205s-2gy8shx.js"],""]
+d:I[51470,["/_next/static/chunks/2qyfmejdkko0b.js"],"ToolsMenu"]
+e:I[39756,["/_next/static/chunks/2qyfmejdkko0b.js"],"default"]
+f:I[37457,["/_next/static/chunks/2qyfmejdkko0b.js"],"default"]
+17:I[97367,["/_next/static/chunks/2qyfmejdkko0b.js"],"ViewportBoundary"]
+19:I[97367,["/_next/static/chunks/2qyfmejdkko0b.js"],"MetadataBoundary"]
+1a:"$Sreact.suspense"
+3:["$","header",null,{"className":"print-hide sticky top-0 z-40 border-b border-line-soft bg-white/85 backdrop-blur","children":["$","div",null,{"className":"mx-auto flex h-[72px] max-w-6xl items-center justify-between gap-3 px-5","children":[["$","$Lc",null,{"href":"/","aria-label":"PythonConverter home","className":"flex shrink-0 items-center","children":["$","span",null,{"className":"inline-flex shrink-0 items-center gap-2.5","children":[["$","span",null,{"className":"flex size-9 items-center justify-center rounded-full bg-brand shadow-[0_8px_18px_-8px_rgba(47,91,234,0.9)]","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","children":[["$","path",null,{"d":"M8 4h5a3 3 0 0 1 3 3v3H9a3 3 0 0 0-3 3v1H5a2 2 0 0 1-2-2V7a3 3 0 0 1 3-3h2z","fill":"#fff"}],["$","path",null,{"d":"M16 20h-5a3 3 0 0 1-3-3v-3h7a3 3 0 0 0 3-3v-1h1a2 2 0 0 1 2 2v5a3 3 0 0 1-3 3h-2z","fill":"#bcd0ff"}]]}]}],["$","span",null,{"className":"text-[19px] font-semibold tracking-[-0.5px] text-ink","children":["Python",["$","span",null,{"className":"text-brand","children":"Converter"}]]}]]}]}],["$","nav",null,{"aria-label":"Main navigation","className":"hidden items-center gap-1 text-[14px] font-medium text-ink-soft md:flex","children":[["$","$Ld",null,{"className":""}],[["$","$Lc","/how-to-convert-jupyter-notebook-to-pdf",{"href":"/how-to-convert-jupyter-notebook-to-pdf","className":"rounded-full px-3 py-2 hover:text-brand","children":"How to"}],["$","$Lc","/how-to-convert-jupyter-notebook-to-pdf#fix-nbconvert-pdf-errors",{"href":"/how-to-convert-jupyter-notebook-to-pdf#fix-nbconvert-pdf-errors","className":"rounded-full px-3 py-2 hover:text-brand","children":"Fix errors"}],["$","$Lc","/embed",{"href":"/embed","className":"rounded-full px-3 py-2 hover:text-brand","children":"Embed"}],["$","$Lc","/faq",{"href":"/faq","className":"rounded-full px-3 py-2 hover:text-brand","children":"FAQ"}]]]}],["$","div",null,{"className":"flex items-center gap-3","children":[["$","nav",null,{"aria-label":"Mobile navigation","className":"flex items-center text-[14px] font-medium text-ink md:hidden","children":["$","$Ld",null,{"className":"[&>div]:right-0 [&>div]:left-auto"}]}],["$","$Lc",null,{"href":"/#convert","className":"btn !px-5 !py-2 text-[13px]","children":"Get Started"}]]}]]}]}]
+4:["$","main",null,{"className":"flex-1","children":["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
+5:[["$","section",null,{"className":"print-hide mx-auto mt-24 max-w-6xl px-5","children":["$","div",null,{"className":"relative overflow-hidden rounded-[28px] bg-gradient-to-br from-[#2f5bea] to-[#1b36a8] px-8 py-14 text-center text-white sm:px-14","children":[["$","span",null,{"className":"float-chip left-[6%] top-[18%] hidden bg-white/15 sm:flex","children":".py"}],["$","span",null,{"className":"float-chip right-[7%] bottom-[16%] hidden bg-white/15 sm:flex","children":"PDF"}],["$","h2",null,{"className":"text-[30px] font-semibold tracking-[-1px] sm:text-[40px]","children":"Ready to Convert Your Python?"}],["$","p",null,{"className":"mx-auto mt-3 max-w-lg text-[16px] text-white/80","children":"It’s free and runs in your browser. Drop a notebook or script and have a clean file in seconds."}],["$","div",null,{"className":"mt-7 flex flex-wrap justify-center gap-3","children":[["$","$Lc",null,{"href":"/#convert","className":"btn !bg-white !text-brand-dark","children":"Start Converting"}],["$","$Lc",null,{"href":"/faq","className":"btn btn-ghost","children":"Read the FAQ"}]]}]]}]}],["$","footer",null,{"className":"print-hide mt-16 bg-navy text-[#aab6e8]","children":[["$","div",null,{"className":"mx-auto grid max-w-6xl gap-10 px-5 py-12 sm:grid-cols-[1.4fr_1fr_1fr_1fr]","children":[["$","div",null,{"children":[["$","$Lc",null,{"href":"/","aria-label":"PythonConverter home","children":["$","span",null,{"className":"inline-flex shrink-0 items-center gap-2.5","children":[["$","span",null,{"className":"flex size-9 items-center justify-center rounded-full bg-brand shadow-[0_8px_18px_-8px_rgba(47,91,234,0.9)]","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","children":[["$","path",null,{"d":"M8 4h5a3 3 0 0 1 3 3v3H9a3 3 0 0 0-3 3v1H5a2 2 0 0 1-2-2V7a3 3 0 0 1 3-3h2z","fill":"#fff"}],["$","path",null,{"d":"M16 20h-5a3 3 0 0 1-3-3v-3h7a3 3 0 0 0 3-3v-1h1a2 2 0 0 1 2 2v5a3 3 0 0 1-3 3h-2z","fill":"#bcd0ff"}]]}]}],["$","span",null,{"className":"text-[19px] font-semibold tracking-[-0.5px] text-white","children":["Python",["$","span",null,{"className":"text-[#9db4ff]","children":"Converter"}]]}]]}]}],["$","p",null,{"className":"mt-3 max-w-xs text-[14px] leading-relaxed text-[#aab6e8]","children":"Your gateway to Python file conversion. Notebooks, scripts and exports, handled locally in your browser with no account or installation."}]]}],[["$","div","Tools",{"children":[["$","p",null,{"className":"text-[14px] font-semibold text-white","children":"Tools"}],["$","ul",null,{"className":"mt-3 space-y-2 text-[14px] text-[#aab6e8]","children":[["$","li","/",{"children":["$","$Lc",null,{"href":"/","className":"hover:text-white","children":"ipynb to PDF"}]}],["$","li","/ipynb-to-html",{"children":["$","$Lc",null,{"href":"/ipynb-to-html","className":"hover:text-white","children":"ipynb to HTML"}]}],["$","li","/ipynb-to-py",{"children":["$","$Lc",null,{"href":"/ipynb-to-py","className":"hover:text-white","children":"ipynb to PY"}]}],["$","li","/py-to-ipynb",{"children":["$","$Lc",null,{"href":"/py-to-ipynb","className":"hover:text-white","children":"PY to ipynb"}]}],["$","li","/ipynb-viewer",{"children":["$","$Lc",null,{"href":"/ipynb-viewer","className":"hover:text-white","children":"ipynb viewer"}]}],["$","li","/colab-to-pdf",{"children":["$","$Lc",null,{"href":"/colab-to-pdf","className":"hover:text-white","children":"Colab to PDF"}]}]]}]]}],["$","div","Guides",{"children":[["$","p",null,{"className":"text-[14px] font-semibold text-white","children":"Guides"}],["$","ul",null,{"className":"mt-3 space-y-2 text-[14px] text-[#aab6e8]","children":[["$","li","/how-to-convert-jupyter-notebook-to-pdf",{"children":["$","$Lc",null,{"href":"/how-to-convert-jupyter-notebook-to-pdf","className":"hover:text-white","children":"How to convert a notebook to PDF"}]}],["$","li","/how-to-convert-jupyter-notebook-to-pdf#fix-nbconvert-pdf-errors",{"children":["$","$Lc",null,{"href":"/how-to-convert-jupyter-notebook-to-pdf#fix-nbconvert-pdf-errors","className":"hover:text-white","children":"Fix nbconvert PDF errors"}]}],["$","li","/faq",{"children":["$","$Lc",null,{"href":"/faq","className":"hover:text-white","children":"FAQ"}]}]]}]]}],["$","div","Project",{"children":["$L10","$L11"]}]]]}],"$L12"]}]]
+6:["$","$1","c",{"children":[null,["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:Td24,[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PythonConverter — IPYNB viewer","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","url":"https://pythonconverter.app/ipynb-viewer","description":"Free browser-based viewer that opens Jupyter notebook .ipynb files from disk or a GitHub link without uploading them.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://opensource.org/licenses/MIT","sameAs":"https://github.com/wangxiaoxiang5599/ipynbtopdf"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I open an .ipynb file without Jupyter or Python?","acceptedAnswer":{"@type":"Answer","text":"Drop the file on this page, or paste a link to it. It is rendered by JavaScript in your browser, so nothing needs installing and nothing is sent anywhere."}},{"@type":"Question","name":"Is my notebook uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. When you choose a file, your browser reads it locally. When you paste a link, your browser fetches it from that address directly. This site has no server that receives files."}},{"@type":"Question","name":"What is an .ipynb file?","acceptedAnswer":{"@type":"Answer","text":"A Jupyter notebook. Inside it is JSON: a list of cells, each either Markdown text or code, and for code cells the outputs that were saved the last time it ran — text, tables, images as base64. That is why it opens in a text editor as a wall of braces, and why a viewer is needed to read it."}},{"@type":"Question","name":"Can I open a notebook from GitHub?","acceptedAnswer":{"@type":"Answer","text":"Yes. Paste the notebook's GitHub address — the one in your browser's bar when you are looking at it — and click Open link. Gist links work too. The link is turned into the raw file address and your browser fetches it. Private repositories can't be read this way; download the file and open it here."}},{"@type":"Question","name":"GitHub says “Sorry, something went wrong. Reload?” on my notebook","acceptedAnswer":{"@type":"Answer","text":"GitHub's own renderer gives up on large notebooks and on some outputs. Paste the same link here instead. This viewer reads the file itself, so the size limit is your browser's memory, not GitHub's render budget."}},{"@type":"Question","name":"Can I run or edit the notebook here?","acceptedAnswer":{"@type":"Answer","text":"No. This is a reader. Running code needs a kernel, which means Python on a machine somewhere; editing needs Jupyter or VS Code. What you can do here is read, hide code or outputs, and save a copy as PDF, HTML or a script."}},{"@type":"Question","name":"Does it work with Google Colab and Kaggle notebooks?","acceptedAnswer":{"@type":"Answer","text":"Yes. Both save standard .ipynb files. In Colab use File → Download → .ipynb; in Kaggle use File → Download Notebook. Then open the file here."}},{"@type":"Question","name":"Is there a size limit?","acceptedAnswer":{"@type":"Answer","text":"Only your browser's memory. Notebooks with hundreds of embedded images are the slow case. There is no upload, so there is no upload limit."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No account, no watermark, no limit on how many you open. The code is open source under the MIT licence."}}]}]7:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$13"}}],"$L14"],["$L15"],"$L16"]}]
+9:["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","div",null,{"hidden":true,"children":["$","$L19",null,{"children":["$","$1a",null,{"name":"Next.Metadata","children":"$L1b"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0xms5w3cqs6oy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+1c:I[99511,["/_next/static/chunks/2qyfmejdkko0b.js","/_next/static/chunks/3205s-2gy8shx.js"],"Converter"]
+21:I[97367,["/_next/static/chunks/2qyfmejdkko0b.js"],"OutletBoundary"]
+8:C
+10:["$","p",null,{"className":"text-[14px] font-semibold text-white","children":"Project"}]
+11:["$","ul",null,{"className":"mt-3 space-y-2 text-[14px] text-[#aab6e8]","children":[["$","li","/privacy",{"children":["$","$Lc",null,{"href":"/privacy","className":"hover:text-white","children":"Privacy details"}]}],["$","li","/embed",{"children":["$","$Lc",null,{"href":"/embed","className":"hover:text-white","children":"Embed the converter"}]}],["$","li","https://github.com/wangxiaoxiang5599/ipynbtopdf",{"children":["$","$Lc",null,{"href":"https://github.com/wangxiaoxiang5599/ipynbtopdf","className":"hover:text-white","children":"Source on GitHub"}]}],["$","li","https://github.com/wangxiaoxiang5599/ipynbtopdf/blob/master/LICENSE",{"children":["$","$Lc",null,{"href":"https://github.com/wangxiaoxiang5599/ipynbtopdf/blob/master/LICENSE","className":"hover:text-white","children":"MIT licence"}]}],["$","li","https://github.com/wangxiaoxiang5599/ipynbtopdf/issues",{"children":["$","$Lc",null,{"href":"https://github.com/wangxiaoxiang5599/ipynbtopdf/issues","className":"hover:text-white","children":"Report a problem"}]}],["$","li","mailto:hello@pythonconverter.app",{"children":["$","$Lc",null,{"href":"mailto:hello@pythonconverter.app","className":"hover:text-white","children":"hello@pythonconverter.app"}]}]]}]
+12:["$","div",null,{"className":"border-t border-white/10","children":["$","p",null,{"className":"mx-auto max-w-6xl px-5 py-5 text-[13px] text-[#8795cf]","children":["© ",2026," PythonConverter · An independent open-source project. Not affiliated with Project Jupyter or Google Colab."]}]}]
+14:["$","div",null,{"className":"mx-auto max-w-6xl px-5","children":[["$","section",null,{"className":"print-hide pt-12 pb-10 text-center sm:pt-16","children":[["$","h1",null,{"className":"text-[34px] leading-[1.15] font-semibold text-ink sm:text-[42px] sm:leading-[52px]","children":"Open and view .ipynb files online"}],["$","p",null,{"className":"mx-auto mt-3 max-w-2xl text-[19px] leading-snug text-ink-soft sm:text-[22px] sm:leading-8","children":"Read a Jupyter notebook in your browser, from a file or a GitHub link. No Python, no Jupyter, and the file never leaves your computer."}]]}],["$","section",null,{"className":"print-area","children":["$","$L1c",null,{"mode":"view"}]}],["$","section",null,{"className":"print-hide mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-x-8 gap-y-3 text-[15px] text-ink-soft","children":[["$","span","No upload",{"className":"inline-flex items-center gap-2","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Zm-3 9 2 2 4-4"}]}],"No upload"]}],["$","span","No account",{"className":"inline-flex items-center gap-2","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-8 9a8 8 0 0 1 16 0"}]}],"No account"]}],["$","span","No install",{"className":"inline-flex items-center gap-2","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M13 2 4 14h7l-1 8 9-12h-7l1-8Z"}]}],"No install"]}],["$","span","Open source",{"className":"inline-flex items-center gap-2","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"m8 7-5 5 5 5m8-10 5 5-5 5m-3-12-2 14"}]}],["$","a",null,{"href":"https://github.com/wangxiaoxiang5599/ipynbtopdf","className":"hover:text-brand","children":"Open source"}]]}]]}],["$","section",null,{"className":"print-hide mt-28","children":[["$","div",null,{"className":"text-center","children":[["$","h2",null,{"className":"text-[30px] font-semibold text-ink sm:text-[34px]","children":"What an .ipynb file is"}],["$","p",null,{"className":"mx-auto mt-3 max-w-2xl text-[17px] leading-relaxed text-ink-soft","children":"A Jupyter notebook is a JSON file. Open one in a text editor and this is what you get: a list of cells, each with its type, its source, and — for code — the outputs saved the last time it ran. Images are in there as base64 text, which is why a notebook with a few plots is megabytes long and why it needs a viewer."}]]}],["$","pre",null,{"className":"mx-auto mt-8 max-w-3xl overflow-x-auto rounded-2xl border border-line bg-surface px-6 py-5 font-mono text-[13px] leading-relaxed text-ink","children":"{\n  \"cells\": [\n    { \"cell_type\": \"markdown\", \"source\": [\"# Housing price analysis\"] },\n    { \"cell_type\": \"code\",\n      \"execution_count\": 1,\n      \"source\": [\"df = pd.read_csv(\\\"ames.csv\\\")\\n\", \"df.head()\"],\n      \"outputs\": [{ \"output_type\": \"execute_result\",\n                    \"data\": { \"text/html\": [\"<table>...</table>\"] } }] }\n  ],\n  \"metadata\": { \"kernelspec\": { \"display_name\": \"Python 3\" } },\n  \"nbformat\": 4\n}"}]]}],["$","section",null,{"className":"print-hide mt-24","children":[["$","div",null,{"className":"text-center","children":[["$","h2",null,{"className":"text-[30px] font-semibold text-ink sm:text-[34px]","children":"Five ways to open an .ipynb file"}],["$","p",null,{"className":"mx-auto mt-3 max-w-2xl text-[17px] leading-relaxed text-ink-soft","children":"To read a notebook you need a renderer; to run or edit it you need a kernel, which means Python somewhere. Pick by what you want to do with it."}]]}],"$L1d"]}],"$L1e","$L1f","$L20"]}]
+15:["$","script","script-0",{"src":"/_next/static/chunks/3205s-2gy8shx.js","async":true,"nonce":"$undefined"}]
+16:["$","$L21",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]
+1d:["$","div",null,{"className":"mt-10 overflow-x-auto rounded-2xl border border-line bg-surface","children":["$","table",null,{"className":"w-full min-w-[760px] text-left text-[15px]","children":[["$","thead",null,{"className":"text-muted","children":["$","tr",null,{"className":"border-b border-line","children":[["$","th",null,{"className":"px-5 py-4 font-medium","children":"Method"}],["$","th",null,{"className":"px-5 py-4 font-medium","children":"Needs installing"}],["$","th",null,{"className":"px-5 py-4 font-medium","children":"Can run code"}],["$","th",null,{"className":"px-5 py-4 font-medium","children":"Large notebooks"}],["$","th",null,{"className":"px-5 py-4 font-medium","children":"Your file"}]]}]}],["$","tbody",null,{"className":"divide-y divide-line-soft","children":[["$","tr","This viewer",{"className":"bg-brand-soft","children":[["$","td",null,{"className":"px-5 py-4 font-medium text-ink","children":"This viewer"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Nothing"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"No"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Yes, limited by your browser's memory"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Stays on your computer"}]]}],["$","tr","Jupyter / JupyterLab",{"className":"$undefined","children":[["$","td",null,{"className":"px-5 py-4 font-medium text-ink","children":"Jupyter / JupyterLab"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Python + Jupyter"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Yes"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Yes"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Stays on your computer"}]]}],["$","tr","VS Code",{"className":"$undefined","children":[["$","td",null,{"className":"px-5 py-4 font-medium text-ink","children":"VS Code"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"VS Code + Jupyter extension (+ Python to run)"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Yes, with a kernel"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Yes"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Stays on your computer"}]]}],["$","tr","Google Colab",{"className":"$undefined","children":[["$","td",null,{"className":"px-5 py-4 font-medium text-ink","children":"Google Colab"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"A Google account"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Yes"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Yes"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Uploaded to Google Drive"}]]}],["$","tr","GitHub's file view",{"className":"$undefined","children":[["$","td",null,{"className":"px-5 py-4 font-medium text-ink","children":"GitHub's file view"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Nothing"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"No"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Often “Sorry, something went wrong” or truncated"}],["$","td",null,{"className":"px-5 py-4 text-ink-soft","children":"Only if the repo is"}]]}]]}]]}]}]
+1e:["$","section",null,{"className":"print-hide mt-24 text-center","children":[["$","h2",null,{"className":"text-[30px] font-semibold text-ink sm:text-[34px]","children":"What you can do here"}],["$","div",null,{"className":"mt-10 grid gap-5 text-left sm:grid-cols-3","children":[["$","div","Read it",{"className":"card","children":[["$","h3",null,{"className":"text-[20px] font-medium text-ink","children":"Read it"}],["$","p",null,{"className":"mt-1.5 text-[14px] leading-relaxed text-muted","children":"Markdown, highlighted code, LaTeX maths, plots, DataFrames and printed output, in the order they were saved. An outline of the headings sits beside it for long notebooks."}]]}],["$","div","Show only what you need",{"className":"card","children":[["$","h3",null,{"className":"text-[20px] font-medium text-ink","children":"Show only what you need"}],["$","p",null,{"className":"mt-1.5 text-[14px] leading-relaxed text-muted","children":"Hide the code to read the write-up, hide the outputs to review the code, or show the In [n] labels to follow the execution order."}]]}],["$","div","Keep a copy",{"className":"card","children":[["$","h3",null,{"className":"text-[20px] font-medium text-ink","children":"Keep a copy"}],["$","p",null,{"className":"mt-1.5 text-[14px] leading-relaxed text-muted","children":"Save it as a PDF, a single HTML file or a .py script. The notebook goes straight to the converter, already loaded."}]]}]]}],["$","div",null,{"className":"mx-auto mt-8 max-w-3xl text-left","children":[["$","p",null,{"className":"text-[15px] font-medium text-ink","children":"And what you can’t"}],["$","ul",null,{"className":"mt-2 list-disc space-y-1 pl-5 text-[15px] leading-relaxed text-muted","children":[["$","li","Run cells. Nothing executes here; you see the outputs that were saved in the file.",{"children":"Run cells. Nothing executes here; you see the outputs that were saved in the file."}],["$","li","Edit cells. This is a reader. To change the notebook, open it in Jupyter or VS Code.",{"children":"Edit cells. This is a reader. To change the notebook, open it in Jupyter or VS Code."}],["$","li","Show widgets and interactive charts. They need a running kernel; a static image is shown when one was saved.",{"children":"Show widgets and interactive charts. They need a running kernel; a static image is shown when one was saved."}]]}]]}],["$","p",null,{"className":"mt-8 text-[16px] text-ink-soft","children":["Straight to a converter instead?"," ",["$","$Lc",null,{"href":"/","className":"font-medium text-brand-dark hover:underline","children":"PDF"}]," · ",["$","$Lc",null,{"href":"/ipynb-to-html","className":"font-medium text-brand-dark hover:underline","children":"HTML"}]," · ",["$","$Lc",null,{"href":"/ipynb-to-py","className":"font-medium text-brand-dark hover:underline","children":"Python script"}]]}]]}]
+25:I[27201,["/_next/static/chunks/2qyfmejdkko0b.js"],"IconMark"]
+1f:["$","section",null,{"className":"print-hide mt-24","children":["$","div",null,{"className":"card mx-auto max-w-3xl sm:p-10","children":[["$","h2",null,{"className":"text-[26px] font-semibold text-ink sm:text-[30px]","children":"How it works, and why you can trust it"}],["$","div",null,{"className":"mt-4 space-y-4 text-[16px] leading-relaxed text-ink-soft","children":[["$","p",null,{"children":"The viewer is JavaScript running in this page. Markdown is rendered with markdown-it, code is highlighted with highlight.js, equations are typeset with KaTeX, and the result is sanitised with DOMPurify before it is shown. A pasted link is fetched by your browser from that address; the file passes from the host to you and nowhere else."}],["$","p",null,{"children":[["$","a",null,{"href":"https://github.com/wangxiaoxiang5599/ipynbtopdf","className":"font-medium text-brand-dark hover:underline","children":"The source is on GitHub"}]," ","under the MIT licence, and the site is a static export with no server behind it."]}]]}]]}]}]
+20:["$","section",null,{"className":"print-hide mt-24","children":[["$","h2",null,{"className":"text-center text-[30px] font-semibold text-ink sm:text-[34px]","children":"Questions"}],["$","dl",null,{"className":"mx-auto mt-10 max-w-3xl divide-y divide-line-soft rounded-2xl border border-line bg-surface px-6 sm:px-8","children":[["$","div","How do I open an .ipynb file without Jupyter or Python?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"How do I open an .ipynb file without Jupyter or Python?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"Drop the file on this page, or paste a link to it. It is rendered by JavaScript in your browser, so nothing needs installing and nothing is sent anywhere."}]]}],["$","div","Is my notebook uploaded?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"Is my notebook uploaded?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"No. When you choose a file, your browser reads it locally. When you paste a link, your browser fetches it from that address directly. This site has no server that receives files."}]]}],["$","div","What is an .ipynb file?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"What is an .ipynb file?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"A Jupyter notebook. Inside it is JSON: a list of cells, each either Markdown text or code, and for code cells the outputs that were saved the last time it ran — text, tables, images as base64. That is why it opens in a text editor as a wall of braces, and why a viewer is needed to read it."}]]}],["$","div","Can I open a notebook from GitHub?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"Can I open a notebook from GitHub?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"Yes. Paste the notebook's GitHub address — the one in your browser's bar when you are looking at it — and click Open link. Gist links work too. The link is turned into the raw file address and your browser fetches it. Private repositories can't be read this way; download the file and open it here."}]]}],["$","div","GitHub says “Sorry, something went wrong. Reload?” on my notebook",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"GitHub says “Sorry, something went wrong. Reload?” on my notebook"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"GitHub's own renderer gives up on large notebooks and on some outputs. Paste the same link here instead. This viewer reads the file itself, so the size limit is your browser's memory, not GitHub's render budget."}]]}],["$","div","Can I run or edit the notebook here?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"Can I run or edit the notebook here?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"No. This is a reader. Running code needs a kernel, which means Python on a machine somewhere; editing needs Jupyter or VS Code. What you can do here is read, hide code or outputs, and save a copy as PDF, HTML or a script."}]]}],["$","div","Does it work with Google Colab and Kaggle notebooks?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"Does it work with Google Colab and Kaggle notebooks?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"Yes. Both save standard .ipynb files. In Colab use File → Download → .ipynb; in Kaggle use File → Download Notebook. Then open the file here."}]]}],"$L23","$L24"]}]]}]
+23:["$","div","Is there a size limit?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"Is there a size limit?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"Only your browser's memory. Notebooks with hundreds of embedded images are the slow case. There is no upload, so there is no upload limit."}]]}]
+24:["$","div","Is it free?",{"className":"py-6","children":[["$","dt",null,{"className":"text-[18px] font-medium text-ink","children":"Is it free?"}],["$","dd",null,{"className":"mt-2 text-[15px] leading-relaxed text-muted","children":"Yes. No account, no watermark, no limit on how many you open. The code is open source under the MIT licence."}]]}]
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1b:[["$","title","0",{"children":"IPYNB Viewer — open and view Jupyter notebooks online, no upload"}],["$","meta","1",{"name":"description","content":"Open any .ipynb file in your browser and read it like a document — from a file or a GitHub link. No Jupyter, no Python, no upload. Save as PDF, HTML or .py."}],["$","link","2",{"rel":"canonical","href":"https://pythonconverter.app/ipynb-viewer"}],["$","meta","3",{"name":"saashub-verification","content":"ll5x04t5cm0v"}],["$","meta","4",{"property":"og:title","content":"IPYNB Viewer — open and view Jupyter notebooks online, no upload"}],["$","meta","5",{"property":"og:description","content":"Open any .ipynb file in your browser and read it like a document — from a file or a GitHub link. No Jupyter, no Python, no upload. Save as PDF, HTML or .py."}],["$","meta","6",{"property":"og:url","content":"https://pythonconverter.app/ipynb-viewer"}],["$","meta","7",{"property":"og:site_name","content":"PythonConverter"}],["$","meta","8",{"property":"og:image","content":"https://pythonconverter.app/og.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"PythonConverter"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"IPYNB Viewer — open and view Jupyter notebooks online, no upload"}],["$","meta","15",{"name":"twitter:description","content":"Open any .ipynb file in your browser and read it like a document — from a file or a GitHub link. No Jupyter, no Python, no upload. Save as PDF, HTML or .py."}],["$","meta","16",{"name":"twitter:image","content":"https://pythonconverter.app/og.png"}],["$","link","17",{"rel":"icon","href":"/favicon.ico?favicon.27snbuw6e-plq.ico","sizes":"64x64","type":"image/x-icon"}],["$","link","18",{"rel":"icon","href":"/icon.png?icon.3o5_j90b97nv3.png","sizes":"64x64","type":"image/png"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.21p7iknahcw3s.png","sizes":"180x180","type":"image/png"}],["$","$L25","20",{}]]
+22:null

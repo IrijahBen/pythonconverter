@@ -1,0 +1,9 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,80561,e=>{"use strict";var t=e.i(43476),o=e.i(71645),r=e.i(47167);let i={name:"PythonConverter",url:r.default.env.NEXT_PUBLIC_SITE_URL?r.default.env.NEXT_PUBLIC_SITE_URL:"https://pythonconverter.app",tagline:"Convert Python notebooks and scripts to PDF, HTML and more — right in your browser",repo:"https://github.com/wangxiaoxiang5599/ipynbtopdf",email:"hello@pythonconverter.app"};e.s(["EmbedCode",0,function(){let[e,r]=(0,o.useState)(!1),[n,a]=(0,o.useState)(!1),d=`<iframe
+  src="${i.url}/embed/widget"
+  title="Jupyter notebook to PDF converter"
+  width="100%"
+  height="640"
+  style="border: 0; border-radius: 16px"
+  loading="lazy"
+  referrerpolicy="strict-origin-when-cross-origin"
+></iframe>`,s=async()=>{try{await navigator.clipboard.writeText(d),r(!0),a(!1),window.setTimeout(()=>r(!1),2e3)}catch{a(!0)}};return(0,t.jsxs)("div",{children:[(0,t.jsx)("pre",{className:"overflow-x-auto rounded-xl border border-line-soft bg-bg p-4 text-[13px] leading-relaxed text-ink-soft",children:(0,t.jsx)("code",{children:d})}),(0,t.jsxs)("div",{className:"mt-3 flex flex-wrap items-center gap-3",children:[(0,t.jsx)("button",{type:"button",onClick:()=>void s(),className:"rounded-lg bg-brand px-4 py-2.5 text-[14px] font-medium text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand",children:e?"Copied":"Copy embed code"}),(0,t.jsx)("p",{"aria-live":"polite",className:"text-[13px] text-muted",children:n?"Copy was blocked. Select the code above and copy it.":e?"Embed code copied.":"Paste this where the converter should appear."})]})]})}],80561)}]);
